@@ -1,9 +1,9 @@
 """Skyscanner scraper API: Scrapy spider example.
 
 Runs DataGuru's Skyscanner APIs and prints the JSON they return:
-  - Skyscanner Car Service & Airport Transfers: $0.02 per successful request ($20.00 per 1,000)
-  - Skyscanner Flight Details: $0.02 per successful request ($20.00 per 1,000)
-  - Skyscanner Flight Search: $0.02 per successful request ($20.00 per 1,000)
+  - Skyscanner Car Service & Airport Transfers: $0.0014 per successful request ($1.40 per 1,000)
+  - Skyscanner Flight Details: $0.0016 per successful request ($1.60 per 1,000)
+  - Skyscanner Flight Search: $0.0014 per successful request ($1.40 per 1,000)
 
 Setup:
     pip install -r requirements.txt

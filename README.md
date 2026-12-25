@@ -2,15 +2,15 @@
 
 Scrape Skyscanner with a JSON API. This repo has working Python examples for DataGuru's Skyscanner scraper APIs: Skyscanner Car Service & Airport Transfers, Skyscanner Flight Details and Skyscanner Flight Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.02 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0014 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Skyscanner APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Skyscanner Car Service & Airport Transfers](#skyscanner-car-service-airport-transfers) | Scrape airport car hire, pick-and-drop transfer options, vehicle models, daily rental rates, and providers from Skyscanner. | $0.02 | [https://dataguru.cc/apis/skyscanner-car-service/](https://dataguru.cc/apis/skyscanner-car-service/) |
-| [Skyscanner Flight Details](#skyscanner-flight-details) | Retrieve detailed flight itineraries, route duration, direct operating airlines, and airline contact details on Skyscanner. | $0.02 | [https://dataguru.cc/apis/skyscanner-flight-details/](https://dataguru.cc/apis/skyscanner-flight-details/) |
-| [Skyscanner Flight Search](#skyscanner-flight-search) | Search flights between origin and destination on Skyscanner with prices, route statistics, airlines, and schedules. | $0.02 | [https://dataguru.cc/apis/skyscanner-flights-search/](https://dataguru.cc/apis/skyscanner-flights-search/) |
+| [Skyscanner Car Service & Airport Transfers](#skyscanner-car-service-airport-transfers) | Scrape airport car hire, pick-and-drop transfer options, vehicle models, daily rental rates, and providers from Skyscanner. | $0.0014 | [https://dataguru.cc/apis/skyscanner-car-service/](https://dataguru.cc/apis/skyscanner-car-service/) |
+| [Skyscanner Flight Details](#skyscanner-flight-details) | Retrieve detailed flight itineraries, route duration, direct operating airlines, and airline contact details on Skyscanner. | $0.0016 | [https://dataguru.cc/apis/skyscanner-flight-details/](https://dataguru.cc/apis/skyscanner-flight-details/) |
+| [Skyscanner Flight Search](#skyscanner-flight-search) | Search flights between origin and destination on Skyscanner with prices, route statistics, airlines, and schedules. | $0.0014 | [https://dataguru.cc/apis/skyscanner-flights-search/](https://dataguru.cc/apis/skyscanner-flights-search/) |
 
 ## Quick start
 
@@ -45,7 +45,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Scrape airport car hire, pick-and-drop transfer options, vehicle models, daily rental rates, and providers from Skyscanner.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/skyscanner/car-service`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0014 per successful request ($1.40 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/skyscanner-car-service/
 - Documentation: https://dataguru.cc/documentation/skyscanner-car-service/
@@ -137,7 +137,7 @@ Values are type placeholders from the API's published schema, not real data.
 Retrieve detailed flight itineraries, route duration, direct operating airlines, and airline contact details on Skyscanner.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/skyscanner/flights/details`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0016 per successful request ($1.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/skyscanner-flight-details/
 - Documentation: https://dataguru.cc/documentation/skyscanner-flight-details/
@@ -266,7 +266,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search flights between origin and destination on Skyscanner with prices, route statistics, airlines, and schedules.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/skyscanner/flights/search`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0014 per successful request ($1.40 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/skyscanner-flights-search/
 - Documentation: https://dataguru.cc/documentation/skyscanner-flights-search/
